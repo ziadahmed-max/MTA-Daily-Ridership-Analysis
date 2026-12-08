@@ -1,59 +1,54 @@
-# MTA Daily Ridership Analysis & Forecasting
-# تحليل والتنبؤ بعدد ركاب هيئة النقل بنيويورك (MTA)
+﻿# MTA Daily Ridership Analysis (March 2020 â€“ October 2024)
 
-> Graduation Project – Digital Egypt Pioneers Initiative (Data Analysis Track)
-> مشروع التخرج – مبادرة رواد مصر الرقمية (مسار تحليل البيانات)
+An end-to-end data analysis project analyzing New York Metropolitan Transportation Authority (MTA) daily ridership volumes and post-COVID recovery trends across **7 modes** (6 public transit modes + 1 traffic mode) from **March 2020 to October 2024** (56 months / 1,706 days) using **Python**, **Microsoft Excel**, and **Power BI**.
 
 ---
 
-## 📌 Project Description (English)
+## Work Plan
 
-This project analyzes the daily ridership data of the Metropolitan Transportation Authority (MTA) in New York City, covering subways, buses, commuter railroads, and bridges & tunnels.
-
-The project follows the full data analysis workflow: cleaning and preprocessing the data with Power BI (Power Query), defining analysis questions that matter to decision makers, building an interactive Power BI dashboard, and forecasting ridership for the next month to support planning and operational decisions.
-
-**Main objectives:**
-- Clean and prepare the MTA ridership dataset for analysis.
-- Identify ridership trends, busiest days, and seasonal patterns.
-- Measure the recovery of each transport mode compared to pre-pandemic levels.
-- Forecast the total ridership for the next month.
-- Present the results in an interactive dashboard, a final report, and a presentation.
-
-## 📌 وصف المشروع (بالعربي)
-
-يقوم هذا المشروع بتحليل بيانات عدد الركاب اليومي لهيئة النقل في مدينة نيويورك (MTA)، وتشمل مترو الأنفاق والأتوبيسات وقطارات الضواحي والكباري والأنفاق.
-
-يتبع المشروع خطوات تحليل البيانات الكاملة: تنظيف ومعالجة البيانات باستخدام Power BI (Power Query)، وتحديد أسئلة التحليل المهمة لمتخذي القرار، وبناء لوحة بيانات تفاعلية (Dashboard) بـ Power BI، والتنبؤ بعدد الركاب للشهر القادم لدعم قرارات التخطيط والتشغيل.
-
-**أهداف المشروع:**
-- تنظيف وتجهيز بيانات ركاب MTA للتحليل.
-- اكتشاف اتجاهات الركاب وأكثر الأيام ازدحاماً والأنماط الموسمية.
-- قياس مدى تعافي كل وسيلة نقل مقارنة بمستويات ما قبل كورونا.
-- التنبؤ بإجمالي عدد الركاب للشهر القادم.
-- عرض النتائج في داشبورد تفاعلي وتقرير نهائي وعرض تقديمي.
+1. **Data Understanding & Structure:** Inspected the daily ridership table (`MTA_Daily_Ridership`) and dimension tables (`Dim_Transportation` and `Dim_Date`) covering 7 MTA modes from March 2020 to October 2024.
+2. **Data Cleaning & Preprocessing (Python):** Handled missing values, duplicates, and negative values, standardized text/columns, merged dimension tables, and checked outliers and distributions in `MTA_Data_Analysis.ipynb`.
+3. **Exploratory Data Analysis (EDA):** Analyzed monthly and yearly trends, day-of-week patterns, weekday vs. weekend splits, and mode-level recovery rates.
+4. **Excel Analysis & Dashboard:** Built analytical summary tables, KPIs, charts, a dashboard view, and key findings/recommendations in `MTA_Ridership_Analysis.xlsx`.
+5. **Power BI Report:** Built a 4-page interactive report (`Introduction`, `Overview`, `Trends and recovery`, and `Mode Deep-Dive and Actions`) in `MTA_ProjectV3.pbix`.
+6. **Repository & Documentation:** Organized project files, prepared dashboard screenshots, and documented the project in `README.md`.
 
 ---
 
-## 👥 Team Members | أعضاء الفريق
+## Roles & Responsibilities
 
-1.Eng Ziad Ahmed Abdelmawgoud
-
-2.doc  Mohamed Abdelfatah _ Team leader
-
-3.Eng  Fatima Alzhraa Adel
-
-4.Eng Mohamed Raafat
-
-5.Eng Rodina Fathy
-
-6. Marwa Essam
+| Member | Responsibilities |
+| :--- | :--- |
+| **Fatema Elzahraa Adel** | Data exploration, preprocessing support, and analytical validation |
+| **Rodina Fathy** | Excel data organization, summary tables, and quality checks |
+| **Marwa Essam** | Trend analysis, insights summary, and recommendations |
+| **Mohamed Abdelfatah** | Power BI report design, visuals, and dashboard layout |
+| **Mohamed Rafaat** | Data modeling, KPI verification, and cross-tool consistency |
+| **Ziad Ahmed** | Python cleaning/EDA notebook, Excel dashboard, repo structure, and `README.md` |
 
 ---
 
-## 🛠️ Tools | الأدوات
+## KPIs
 
-- Power BI
-- Power Query
-- DAX
+* **Period & Scope:** March 2020 â€“ October 2024 (56 months / 1,706 days) across **7 modes** (Subways, Buses, Bridges and Tunnels, LIRR, Metro-North, Access-A-Ride, and Staten Island Railway).
+* **Ridership Recovery:** Dropped to **~22.8M** monthly riders in **April 2020** (**11.4%** recovery) and reached **~197.7M** in **October 2024** (**86.4%** recovery).
+* **Average Recovery Rate:** Weighted average recovery of **62.4%** (unweighted mode-day average of **62.5%**), hitting **86.4%** in October 2024.
+* **Key Mode Highlights:** **Subways** lead volume (**4.28B** riders, **54.0%** share), followed by **Buses** (**1.72B**, **21.7%**) and **Bridges and Tunnels** (**~1.46B**, **18.4%** with **93.4%** average recovery); **Access-A-Ride** averages **86.2%** recovery.
+* **Day-of-Week Pattern:** Wednesday has the highest average daily ridership (**~5.40M**), while weekend recovery (**66.2%**) exceeds weekday recovery (**61.1%**).
 
+---
 
+## Instructor
+
+* **Instructor:** Kareem Bakli
+
+---
+
+## Project Files
+
+* [Project-Files/Python/MTA_Data_Analysis.ipynb](Project-Files/Python/MTA_Data_Analysis.ipynb)
+* [Project-Files/Excel/MTA_Ridership_Analysis.xlsx](Project-Files/Excel/MTA_Ridership_Analysis.xlsx)
+* [Project-Files/Power-BI/MTA_ProjectV3.pbix](Project-Files/Power-BI/MTA_ProjectV3.pbix)
+* [Project-Files/Dataset/Raw](Project-Files/Dataset/Raw)
+* [Project-Files/Dataset/Processed](Project-Files/Dataset/Processed)
+* [Screenshots](Screenshots)
