@@ -10,13 +10,14 @@ An end-to-end data analysis project analyzing New York Metropolitan Transportati
 
 ## 🗺️ Work Plan
 
-1. **🔍 Data Understanding & Structure:** Inspected `MTA_Daily_Ridership`, `Dim_Transportation`, and `Dim_Date` across 7 MTA modes from March 2020 to October 2024.
-2. **🧹 Data Cleaning & Preprocessing (Python):** Handled missing values, duplicates, and negative values, standardized text/columns, merged dimension tables, and checked outliers in `MTA_Data_Analysis.ipynb`.
-3. **📊 Exploratory Data Analysis (EDA):** Analyzed monthly and yearly trends, day-of-week patterns, weekday vs. weekend splits, and mode-level recovery rates.
-4. **📈 Excel Analysis & Dashboard:** Built summary tables, KPIs, charts, a dashboard view, and recommendations in `MTA_Ridership_Analysis.xlsx`.
-5. **📉 Power BI Report:** Built a 4-page interactive report (`Introduction`, `Overview`, `Trends and recovery`, and `Mode Deep-Dive and Actions`) in `MTA_ProjectV3.pbix`.
-6. **📁 Repository & Documentation:** Organized project files, prepared dashboard screenshots, and documented the project in `README.md`.
-
+| Phase | Stage | Tool / Deliverable | Key Tasks Completed |
+| :--- | :--- | :--- | :--- |
+| **Phase 1** | **Data Understanding & Structure** | Schema & Tables | Inspected `MTA_Daily_Ridership`, `Dim_Transportation`, and `Dim_Date` across 7 MTA modes (March 2020 – October 2024). |
+| **Phase 2** | **Data Cleaning & Preprocessing** | `MTA_Data_Analysis.ipynb` *(Python)* | Handled missing values, duplicates, and negative values, standardized text/columns, merged dimension tables, and checked outliers. |
+| **Phase 3** | **Exploratory Data Analysis (EDA)** | `MTA_Data_Analysis.ipynb` *(Python)* | Analyzed monthly and yearly trends, day-of-week patterns, weekday vs. weekend splits, and mode-level recovery rates. |
+| **Phase 4** | **Excel Analysis & Dashboard** | `MTA_Ridership_Analysis.xlsx` *(Excel)* | Built analytical summary tables, KPIs, charts, a dashboard view, and key findings/recommendations. |
+| **Phase 5** | **Power BI Interactive Report** | `MTA_ProjectV3.pbix` *(Power BI)* | Built a 4-page interactive report (`Introduction`, `Overview`, `Trends and recovery`, and `Mode Deep-Dive and Actions`). |
+| **Phase 6** | **Repository & Documentation** | GitHub Repo & `README.md` | Organized project files, prepared dashboard screenshots, and documented the full workflow and deliverables. |
 ---
 
 ## 👥 Roles & Responsibilities
