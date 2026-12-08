@@ -21,26 +21,36 @@ An end-to-end data analysis project analyzing New York Metropolitan Transportati
 
 ## 👥 Roles & Responsibilities
 
-| Member | Responsibilities |
-| :--- | :--- |
-| **Fatema Elzahraa Adel** | Data exploration, preprocessing support, and analytical validation |
-| **Rodina Fathy** | Excel data organization, summary tables, and quality checks |
-| **Marwa Essam** | Trend analysis, insights summary, and recommendations |
-| **Mohamed Abdelfatah** | Power BI report design, visuals, and dashboard layout |
-| **Mohamed Rafaat** | Data modeling, KPI verification, and cross-tool consistency |
-| **Ziad Ahmed** | Python cleaning/EDA notebook, Excel dashboard, repo structure, and `README.md` |
-
+| Member | Role | Key Responsibilities |
+| :--- | :--- | :--- |
+| **Fatema Elzahraa Adel** | **Power BI Data Visualization & Storytelling** | Designed the Power BI report pages, DAX measures, visual hierarchy, and cross-page navigation in `MTA_ProjectV3.pbix`. |
+| **Ziad Ahmed** | **Power BI Reporting & GitHub Management** | Developed the interactive Power BI report (`MTA_ProjectV3.pbix`), structured the GitHub repository, and authored `README.md`. |
+| **Mohamed Rafaat** | **Python Data Cleaning & Preprocessing** | Handled missing values, duplicates, and data validation, merged dimension tables, and prepared clean datasets in `MTA_Data_Analysis.ipynb`. |
+| **Mohamed Abdelfatah** | **Python Exploratory Data Analysis (EDA)** | Analyzed ridership distributions, monthly/yearly trends, recovery patterns, and statistical summaries in `MTA_Data_Analysis.ipynb`. |
+| **Rodina Fathy** | **Excel Data Modeling & Analysis** | Structured the analytical tables, built dynamic KPI formulas, and verified mode-level and weekday/weekend calculations in `MTA_Ridership_Analysis.xlsx`. |
+| **Marwa Essam** | **Excel Dashboard & Business Insights** | Designed the Excel visual charts and dashboard layout, synthesized key findings, and drafted actionable recommendations in `MTA_Ridership_Analysis.xlsx`. |
 ---
 
 ## 🎯 KPIs
 
-* **📅 Period & Scope:** March 2020 – October 2024 (56 months / 1,706 days) across **7 modes** (Subways, Buses, Bridges and Tunnels, LIRR, Metro-North, Access-A-Ride, and Staten Island Railway).
-* **🔄 Ridership Recovery:** Dropped to **~22.8M** monthly riders in **April 2020** (**11.4%** recovery) and reached **~197.7M** in **October 2024** (**86.4%** recovery).
-* **📊 Average Recovery Rate:** Weighted average recovery of **62.4%** (unweighted mode-day average of **62.5%**), hitting **86.4%** in October 2024.
-* **🚆 Key Mode Highlights:** **Subways** lead volume (**4.28B** riders, **54.0%** share), followed by **Buses** (**1.72B**, **21.7%**) and **Bridges and Tunnels** (**~1.46B**, **18.4%** with **93.4%** average recovery); **Access-A-Ride** averages **86.2%** recovery.
-* **🗓️ Day-of-Week Pattern:** Wednesday has the highest average daily ridership (**~5.40M**), while weekend recovery (**66.2%**) exceeds weekday recovery (**61.1%**).
+### 📊 Overall Performance & Recovery Summary
 
----
+| Metric | Value | Key Takeaway |
+| :--- | :--- | :--- |
+| **📅 Analysis Period** | **March 2020 – October 2024** | **56 months** (1,706 days) across **7 transportation modes** |
+| **📉 Lowest Monthly Ridership** | **~22.8M riders** *(April 2020)* | Dropped to **11.4%** recovery during peak COVID-19 restrictions |
+| **📈 Peak Post-COVID Ridership** | **~197.7M riders** *(October 2024)* | Reached **86.4%** recovery by the end of the analysis period |
+| **🔄 Overall Average Recovery** | **62.4%** *(weighted)* | **62.5%** unweighted mode-day average across the full timeline |
+| **🗓️ Peak Day & Weekend Split** | **Wednesday (~5.40M/day)** | Weekend recovery (**66.2%**) outperforms weekday recovery (**61.1%**) |
+
+### 🚆 Top Modes Breakdown
+
+| Mode | Total Ridership | Volume Share | Average Recovery |
+| :--- | :--- | :--- | :--- |
+| **Subways** | **4.28B** | **54.0%** | Leading transit volume |
+| **Buses** | **1.72B** | **21.7%** | Second-highest transit volume |
+| **Bridges and Tunnels** | **~1.46B** | **18.4%** | **93.4%** *(highest recovery)* |
+| **Access-A-Ride** | — | — | **86.2%** *(strong paratransit recovery)* |---
 
 ## 👨‍🏫 Instructor
 
