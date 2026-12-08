@@ -56,6 +56,16 @@ An end-to-end data analysis project analyzing New York Metropolitan Transportati
 ## 👨‍🏫 Instructor
 
 * **Instructor:** Kareem Bakli
+---
+
+## 🖼️ Dashboard Preview
+
+### 📊 Excel Dashboard
+![Excel Dashboard](Screenshots/excel_dashboard.png)
+
+### 📈 Power BI Report
+![Power BI Overview](Screenshots/powerbi_overview.png)
+![Power BI Trends and Recovery](Screenshots/powerbi_trends_recovery.png)
 
 ---
 
